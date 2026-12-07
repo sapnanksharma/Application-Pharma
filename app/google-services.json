@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "881842529482",
+    "project_id": "pharma-demo-project",
+    "storage_bucket": "pharma-demo-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881842529482:android:589e1f8914c49346520033",
+        "android_client_info": {
+          "package_name": "uk.ac.tees.mad.simpleapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGViMcSciMsOAb1gpaRfxPNdsv5IDLzs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
